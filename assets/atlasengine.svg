@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">AtlasEngine scheduling simulation</title>
+  <desc id="desc">With mixed worker capabilities, optimal matching assigned 32 of 32 jobs in round one. Greedy and FIFO each assigned 16.</desc>
+  <rect width="720" height="420" rx="16" fill="#0a1728"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#f1f6fb">
+    <text x="36" y="53" font-size="24" font-weight="bold" fill="#60e3cd">ATLASENGINE</text>
+    <text x="684" y="53" text-anchor="end" font-size="22" fill="#adbed2">SIMULATION</text>
+    <text x="36" y="115" font-size="37" font-weight="bold">Jobs assigned in round one</text>
+    <g transform="translate(36 155)">
+      <text y="25" font-size="26">Optimal</text>
+      <rect x="138" width="410" height="30" rx="5" fill="#233549"/>
+      <rect x="138" width="410" height="30" rx="5" fill="#45d6c0"/>
+      <text x="648" y="24" text-anchor="end" font-size="25">32/32</text>
+    </g>
+    <g transform="translate(36 217)">
+      <text y="25" font-size="26">Greedy</text>
+      <rect x="138" width="410" height="30" rx="5" fill="#233549"/>
+      <rect x="138" width="205" height="30" rx="5" fill="#87add9"/>
+      <text x="648" y="24" text-anchor="end" font-size="25">16/32</text>
+    </g>
+    <g transform="translate(36 279)">
+      <text y="25" font-size="26">FIFO</text>
+      <rect x="138" width="410" height="30" rx="5" fill="#233549"/>
+      <rect x="138" width="205" height="30" rx="5" fill="#87add9"/>
+      <text x="648" y="24" text-anchor="end" font-size="25">16/32</text>
+    </g>
+    <path d="M36 343H684" stroke="#34475c" stroke-width="2"/>
+    <text x="36" y="387" font-size="24" fill="#bdcedf">32 jobs · Mixed worker capabilities</text>
+  </g>
+</svg>
