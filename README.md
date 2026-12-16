@@ -24,7 +24,7 @@ I'm a **Computer Science & Mathematics sophomore at the University of Southern M
 
 My work sits at the intersection of **AI systems, backend infrastructure, reliability, and distributed systems**. I'm especially interested in building the engineering around intelligent applications: model orchestration, validation, observability, data pipelines, and resilient APIs.
 
-**Right now:** learning Go and distributed-systems fundamentals, contributing to open source, and seeking **Summer 2027 internships in AI systems, infrastructure, and backend engineering**.
+**Right now:** building distributed systems in Go, contributing to open source, and seeking **Summer 2027 internships in AI systems, infrastructure, and backend engineering**.
 
 ### Selected work
 
@@ -76,6 +76,22 @@ My work sits at the intersection of **AI systems, backend infrastructure, reliab
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="39%" valign="middle">
+      <a href="https://github.com/SharifWaqas/AtlasEngine/blob/main/docs/benchmarks.md"><img src="assets/atlasengine.svg" width="100%" alt="Scheduling simulation with mixed worker capabilities. Optimal matching assigned all 32 jobs in round one. FIFO and greedy each assigned 16."></a>
+    </td>
+    <td valign="top">
+      <h3>04 / <a href="https://github.com/SharifWaqas/AtlasEngine">AtlasEngine ↗</a></h3>
+      <p><b>What happens when a worker crashes mid-job?</b></p>
+      <p>I built a distributed job queue in Go and PostgreSQL for hashing and batched CPU inference. The scheduler matches jobs to workers by workload and memory. If a worker stops renewing its lease, another can retry the job without a late result overwriting the new one.</p>
+      <p>In a local load test with three workers and client concurrency of 16, AtlasEngine completed <b>100/100 jobs</b> at <b>96.55 jobs/sec</b> with <b>359 ms p95 completion latency</b>.</p>
+      <p><code>Go</code> <code>PostgreSQL</code> <code>Docker Compose</code> <code>Prometheus</code> <code>Grafana</code></p>
+      <p><a href="https://github.com/SharifWaqas/AtlasEngine">Explore the code →</a> &nbsp;·&nbsp; <a href="https://github.com/SharifWaqas/AtlasEngine/blob/main/docs/benchmarks.md">See benchmarks →</a></p>
+    </td>
+  </tr>
+</table>
+
 ### Open source
 
 **[pytest · PR #15157](https://github.com/pytest-dev/pytest/pull/15157)** — Proposed a fix for string-based `monkeypatch.setattr` / `delattr` resolution when a cached submodule is missing its parent-package attribute. Added regression coverage for both operations and undo behavior.
@@ -84,11 +100,11 @@ My work sits at the intersection of **AI systems, backend infrastructure, reliab
 
 | | |
 | :-- | :-- |
-| **Languages** | Python · C++ · SQL · Go *(learning)* |
+| **Languages** | Python · C++ · SQL · Go |
 | **Backend & data** | FastAPI · REST APIs · PostgreSQL · SQLAlchemy |
-| **Infrastructure** | Docker · Git · GitHub · queue-based processing |
+| **Infrastructure** | Docker · Git · GitHub · distributed job queues · Prometheus · Grafana |
 | **AI systems** | Multimodal model integration · provider fallback · structured output validation · deterministic risk logic |
-| **Exploring next** | Distributed job queues · AI infrastructure · reliability engineering |
+| **Exploring next** | AI infrastructure · reliability engineering |
 
 ---
 
